@@ -1,0 +1,65 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+body{
+    width: 100%;
+    height: 100vh;
+    background-color: rgb(13,17,23);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.signup-card{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  color: white;
+  gap: 30px;
+  /*background-color: rgb(21,27,35);*/
+  background-color:  rgb(21,27,35);
+  border: 1px olid red;
+  padding: 30px 40px;
+  border-radius: 30px;
+}
+.inputs{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  text-align: left;
+}
+input{
+  width: 230px;
+  padding: 6px 12px;
+  font-size: 14px;
+  border-radius: 20px;
+  border: none;
+  gap: 20px;
+  margin: 3px;
+}
+.signup-btn{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  gap: 15px;
+  font-size: 14px;
+
+}
+.signup:hover{
+    background-color:  rgba(43, 132, 248, 1);
+    cursor: pointer;
+
+}
+.signup{
+    margin-top: 25px;
+    background-color:  rgb(68,147,248);
+    color: white;
+}
+label{
+  display: flex;
+  justify-items: flex-start;
+  text-align: left;
+}

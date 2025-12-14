@@ -1,0 +1,70 @@
+*{
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+  font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif ;
+}
+body{
+  width: 100%;
+  height: 100vh;
+  background-color: rgb(13,17,23);
+}
+nav{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #f9f9f9;
+  padding: 10px 40px;
+  box-shadow: 0px -1px 17px white;
+  color: black;
+width: 100%;
+gap: 500px;
+border-radius: 6px;
+}
+.error-txt{
+  display: none;
+}
+h1{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 70vh;
+  font-size: 40px;
+}
+ul{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 60px;
+}
+li{
+  text-decoration: none;
+  list-style: none;
+  font-size: 15px;
+  font-weight: 600;
+  color: black;
+}
+li:hover{
+  color: rgb(46, 46, 46);
+  cursor: pointer;
+}
+.logo{
+  height: 60px;
+
+}
+.signin-btn{
+  padding: 7px 30px;
+  font-size: 15px;
+  border-radius: 6px;
+  border: none;
+  background-color: rgb(68,147,248);
+  color: white;
+  font-weight: 500;
+}
+.signin-btn:hover{
+  background-color: rgba(50, 135, 247, 1);
+  cursor: pointer;
+}
+h1{
+  color: white;
+}
